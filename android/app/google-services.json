@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346636826097",
+    "project_id": "xo-game-31919",
+    "storage_bucket": "xo-game-31919.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346636826097:android:bc838f438e6975a9e34050",
+        "android_client_info": {
+          "package_name": "com.example.xogame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4b4kIIl45pAXXzVigEnsRcqF0Q8EFb3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
